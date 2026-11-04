@@ -1,3 +1,5 @@
 __pycache__/
 .ipynb_checkpoints/
 .venv/
+# данные скачиваются скриптом download_data.py (Kaggle)
+data/
