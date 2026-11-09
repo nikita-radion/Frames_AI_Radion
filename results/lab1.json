@@ -1,0 +1,138 @@
+[
+  {
+    "lab": "lab1",
+    "algorithm": "KNN",
+    "task": "classification",
+    "variant": "sklearn baseline",
+    "ROC-AUC": 0.7221286847767134,
+    "F1": 0.6692391700036403,
+    "Accuracy": 0.6755,
+    "fit_sec": 0.114,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab1",
+    "algorithm": "KNN",
+    "task": "regression",
+    "variant": "sklearn baseline",
+    "MAE": 5773.367683333334,
+    "RMSE": 9216.74590331407,
+    "R2": 0.8324485290091328,
+    "fit_sec": 0.004,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab1",
+    "algorithm": "KNN",
+    "task": "classification",
+    "variant": "sklearn improved",
+    "ROC-AUC": 0.7925908710500803,
+    "F1": 0.7084543647760281,
+    "Accuracy": 0.7275714285714285,
+    "fit_sec": 0.138,
+    "params": {
+      "clean": true,
+      "features": true,
+      "scale": true,
+      "log_target": false,
+      "n_neighbors": 201,
+      "weights": "uniform"
+    }
+  },
+  {
+    "lab": "lab1",
+    "algorithm": "KNN",
+    "task": "regression",
+    "variant": "sklearn improved",
+    "MAE": 2199.7832672020572,
+    "RMSE": 4786.166463877205,
+    "R2": 0.9548176708935022,
+    "fit_sec": 0.004,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": true,
+      "log_target": false,
+      "n_neighbors": 2,
+      "weights": "distance"
+    }
+  },
+  {
+    "lab": "lab1",
+    "algorithm": "KNN",
+    "task": "classification",
+    "variant": "custom",
+    "ROC-AUC": 0.7224042562952673,
+    "F1": 0.6689966506480268,
+    "Accuracy": 0.6752857142857143,
+    "fit_sec": 0.002,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab1",
+    "algorithm": "KNN",
+    "task": "regression",
+    "variant": "custom",
+    "MAE": 5766.33025,
+    "RMSE": 9201.591453913285,
+    "R2": 0.8329990623193338,
+    "fit_sec": 0.002,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab1",
+    "algorithm": "KNN",
+    "task": "classification",
+    "variant": "custom improved",
+    "ROC-AUC": 0.7925904730907667,
+    "F1": 0.7084543647760281,
+    "Accuracy": 0.7275714285714285,
+    "fit_sec": 0.001,
+    "params": {
+      "clean": true,
+      "features": true,
+      "scale": true,
+      "log_target": false,
+      "n_neighbors": 201,
+      "weights": "uniform"
+    }
+  },
+  {
+    "lab": "lab1",
+    "algorithm": "KNN",
+    "task": "regression",
+    "variant": "custom improved",
+    "MAE": 2199.4373613285875,
+    "RMSE": 4785.842238655919,
+    "R2": 0.9548237921826707,
+    "fit_sec": 0.002,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": true,
+      "log_target": false,
+      "n_neighbors": 2,
+      "weights": "distance"
+    }
+  }
+]
