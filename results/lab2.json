@@ -1,0 +1,134 @@
+[
+  {
+    "lab": "lab2",
+    "algorithm": "Linear / Logistic",
+    "task": "classification",
+    "variant": "sklearn baseline",
+    "ROC-AUC": 0.7780855499871183,
+    "F1": 0.7019552449631997,
+    "Accuracy": 0.7136428571428571,
+    "fit_sec": 0.019,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": true,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab2",
+    "algorithm": "Linear / Logistic",
+    "task": "regression",
+    "variant": "sklearn baseline",
+    "MAE": 4536.003415426148,
+    "RMSE": 6800.034197010973,
+    "R2": 0.9087957220700739,
+    "fit_sec": 0.078,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": true,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab2",
+    "algorithm": "Linear / Logistic",
+    "task": "classification",
+    "variant": "sklearn improved",
+    "ROC-AUC": 0.7922054729650525,
+    "F1": 0.7073787449237606,
+    "Accuracy": 0.7272142857142857,
+    "fit_sec": 0.017,
+    "params": {
+      "clean": true,
+      "features": true,
+      "scale": true,
+      "log_target": false,
+      "C": 10.0
+    }
+  },
+  {
+    "lab": "lab2",
+    "algorithm": "Linear / Logistic",
+    "task": "regression",
+    "variant": "sklearn improved",
+    "MAE": 4206.306130118729,
+    "RMSE": 6557.79392740801,
+    "R2": 0.9151779925867529,
+    "fit_sec": 0.022,
+    "params": {
+      "clean": false,
+      "features": true,
+      "scale": true,
+      "log_target": false,
+      "alpha": 0.01
+    }
+  },
+  {
+    "lab": "lab2",
+    "algorithm": "Linear / Logistic",
+    "task": "classification",
+    "variant": "custom",
+    "ROC-AUC": 0.7757333043210789,
+    "F1": 0.6988112927191679,
+    "Accuracy": 0.7104285714285714,
+    "fit_sec": 2.796,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": true,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab2",
+    "algorithm": "Linear / Logistic",
+    "task": "regression",
+    "variant": "custom",
+    "MAE": 4536.003415426148,
+    "RMSE": 6800.034197010973,
+    "R2": 0.9087957220700739,
+    "fit_sec": 0.018,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": true,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab2",
+    "algorithm": "Linear / Logistic",
+    "task": "classification",
+    "variant": "custom improved",
+    "ROC-AUC": 0.7922309831774639,
+    "F1": 0.7072161789489811,
+    "Accuracy": 0.727,
+    "fit_sec": 0.113,
+    "params": {
+      "clean": true,
+      "features": true,
+      "scale": true,
+      "log_target": false,
+      "C": 10.0
+    }
+  },
+  {
+    "lab": "lab2",
+    "algorithm": "Linear / Logistic",
+    "task": "regression",
+    "variant": "custom improved",
+    "MAE": 4206.306130118727,
+    "RMSE": 6557.793927408009,
+    "R2": 0.9151779925867529,
+    "fit_sec": 0.019,
+    "params": {
+      "clean": false,
+      "features": true,
+      "scale": true,
+      "log_target": false,
+      "alpha": 0.01
+    }
+  }
+]
