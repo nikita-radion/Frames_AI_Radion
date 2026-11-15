@@ -1,0 +1,138 @@
+[
+  {
+    "lab": "lab3",
+    "algorithm": "Decision Tree",
+    "task": "classification",
+    "variant": "sklearn baseline",
+    "ROC-AUC": 0.6334604925585281,
+    "F1": 0.6335545564832655,
+    "Accuracy": 0.6332142857142857,
+    "fit_sec": 0.193,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab3",
+    "algorithm": "Decision Tree",
+    "task": "regression",
+    "variant": "sklearn baseline",
+    "MAE": 1607.3449166666667,
+    "RMSE": 4096.4688608198485,
+    "R2": 0.9669011936717201,
+    "fit_sec": 0.176,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab3",
+    "algorithm": "Decision Tree",
+    "task": "classification",
+    "variant": "sklearn improved",
+    "ROC-AUC": 0.7938336673742588,
+    "F1": 0.7214149420226038,
+    "Accuracy": 0.7288571428571429,
+    "fit_sec": 0.099,
+    "params": {
+      "clean": true,
+      "features": true,
+      "scale": false,
+      "log_target": false,
+      "max_depth": 8,
+      "min_samples_leaf": 100
+    }
+  },
+  {
+    "lab": "lab3",
+    "algorithm": "Decision Tree",
+    "task": "regression",
+    "variant": "sklearn improved",
+    "MAE": 1629.2891666666667,
+    "RMSE": 4195.189191850192,
+    "R2": 0.9652866826938848,
+    "fit_sec": 0.296,
+    "params": {
+      "clean": false,
+      "features": true,
+      "scale": false,
+      "log_target": false,
+      "max_depth": null,
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "lab": "lab3",
+    "algorithm": "Decision Tree",
+    "task": "classification",
+    "variant": "custom",
+    "ROC-AUC": 0.6338997273958293,
+    "F1": 0.6316238102003126,
+    "Accuracy": 0.6295714285714286,
+    "fit_sec": 1.001,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab3",
+    "algorithm": "Decision Tree",
+    "task": "regression",
+    "variant": "custom",
+    "MAE": 1702.6869583333332,
+    "RMSE": 4244.830638639093,
+    "R2": 0.9644603005714132,
+    "fit_sec": 1.829,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab3",
+    "algorithm": "Decision Tree",
+    "task": "classification",
+    "variant": "custom improved",
+    "ROC-AUC": 0.7931091773417721,
+    "F1": 0.7237024600335791,
+    "Accuracy": 0.7296428571428571,
+    "fit_sec": 0.07,
+    "params": {
+      "clean": true,
+      "features": true,
+      "scale": false,
+      "log_target": false,
+      "max_depth": 8,
+      "min_samples_leaf": 100
+    }
+  },
+  {
+    "lab": "lab3",
+    "algorithm": "Decision Tree",
+    "task": "regression",
+    "variant": "custom improved",
+    "MAE": 1694.3435,
+    "RMSE": 4300.15555640142,
+    "R2": 0.9635278514194375,
+    "fit_sec": 2.603,
+    "params": {
+      "clean": false,
+      "features": true,
+      "scale": false,
+      "log_target": false,
+      "max_depth": null,
+      "min_samples_leaf": 1
+    }
+  }
+]
