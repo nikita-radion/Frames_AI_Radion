@@ -1,9 +1,12 @@
 """Собственные реализации алгоритмов (numpy)."""
+from .ensemble import (MyRandomForestClassifier,
+                       MyRandomForestRegressor)
 from .knn import MyKNNClassifier, MyKNNRegressor
 from .linear import MyLinearRegression, MyLogisticRegression
 from .tree import MyDecisionTreeClassifier, MyDecisionTreeRegressor
 
 __all__ = [
     "MyKNNClassifier", "MyKNNRegressor", "MyLogisticRegression", "MyLinearRegression",
-    "MyDecisionTreeClassifier", "MyDecisionTreeRegressor",
+    "MyDecisionTreeClassifier", "MyDecisionTreeRegressor", "MyRandomForestClassifier",
+    "MyRandomForestRegressor",
 ]
