@@ -1,0 +1,146 @@
+[
+  {
+    "lab": "lab4",
+    "algorithm": "Random Forest",
+    "task": "classification",
+    "variant": "sklearn baseline",
+    "ROC-AUC": 0.7704325883045187,
+    "F1": 0.711825487944891,
+    "Accuracy": 0.7131428571428572,
+    "fit_sec": 1.044,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab4",
+    "algorithm": "Random Forest",
+    "task": "regression",
+    "variant": "sklearn baseline",
+    "MAE": 1499.1287605992065,
+    "RMSE": 3265.2042687614726,
+    "R2": 0.9789712369692809,
+    "fit_sec": 1.659,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab4",
+    "algorithm": "Random Forest",
+    "task": "classification",
+    "variant": "sklearn improved",
+    "ROC-AUC": 0.7986087811783775,
+    "F1": 0.7186114659253137,
+    "Accuracy": 0.7325,
+    "fit_sec": 0.813,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false,
+      "max_depth": 10,
+      "max_features": "sqrt",
+      "min_samples_leaf": 5,
+      "n_estimators": 150
+    }
+  },
+  {
+    "lab": "lab4",
+    "algorithm": "Random Forest",
+    "task": "regression",
+    "variant": "sklearn improved",
+    "MAE": 1452.4060454424496,
+    "RMSE": 3238.076305612133,
+    "R2": 0.9793192076831128,
+    "fit_sec": 2.941,
+    "params": {
+      "clean": false,
+      "features": true,
+      "scale": false,
+      "log_target": true,
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "n_estimators": 100
+    }
+  },
+  {
+    "lab": "lab4",
+    "algorithm": "Random Forest",
+    "task": "classification",
+    "variant": "custom",
+    "ROC-AUC": 0.7873462979089952,
+    "F1": 0.7155255544840887,
+    "Accuracy": 0.7260714285714286,
+    "fit_sec": 94.442,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab4",
+    "algorithm": "Random Forest",
+    "task": "regression",
+    "variant": "custom",
+    "MAE": 1573.6807613293652,
+    "RMSE": 3394.4384118144867,
+    "R2": 0.9772736922998445,
+    "fit_sec": 137.928,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab4",
+    "algorithm": "Random Forest",
+    "task": "classification",
+    "variant": "custom improved",
+    "ROC-AUC": 0.7969407296132995,
+    "F1": 0.715501519756839,
+    "Accuracy": 0.7325714285714285,
+    "fit_sec": 9.864,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false,
+      "max_depth": 10,
+      "max_features": "sqrt",
+      "min_samples_leaf": 5,
+      "n_estimators": 150
+    }
+  },
+  {
+    "lab": "lab4",
+    "algorithm": "Random Forest",
+    "task": "regression",
+    "variant": "custom improved",
+    "MAE": 1532.6500928298076,
+    "RMSE": 3385.7341217007734,
+    "R2": 0.9773900960893329,
+    "fit_sec": 195.014,
+    "params": {
+      "clean": false,
+      "features": true,
+      "scale": false,
+      "log_target": true,
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "n_estimators": 100
+    }
+  }
+]
