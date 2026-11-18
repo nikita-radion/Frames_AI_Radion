@@ -1,0 +1,146 @@
+[
+  {
+    "lab": "lab5",
+    "algorithm": "Gradient Boosting",
+    "task": "classification",
+    "variant": "sklearn baseline",
+    "ROC-AUC": 0.7995031896336946,
+    "F1": 0.7236084452975048,
+    "Accuracy": 0.7325714285714285,
+    "fit_sec": 2.895,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab5",
+    "algorithm": "Gradient Boosting",
+    "task": "regression",
+    "variant": "sklearn baseline",
+    "MAE": 2937.582843019889,
+    "RMSE": 5038.472340535296,
+    "R2": 0.9499284802181331,
+    "fit_sec": 2.997,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab5",
+    "algorithm": "Gradient Boosting",
+    "task": "classification",
+    "variant": "sklearn improved",
+    "ROC-AUC": 0.7998242407589358,
+    "F1": 0.7227239082161362,
+    "Accuracy": 0.7324285714285714,
+    "fit_sec": 4.961,
+    "params": {
+      "clean": true,
+      "features": false,
+      "scale": false,
+      "log_target": false,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 200,
+      "subsample": 0.8
+    }
+  },
+  {
+    "lab": "lab5",
+    "algorithm": "Gradient Boosting",
+    "task": "regression",
+    "variant": "sklearn improved",
+    "MAE": 1939.3999940167553,
+    "RMSE": 3677.132204005313,
+    "R2": 0.9733307068896753,
+    "fit_sec": 21.982,
+    "params": {
+      "clean": false,
+      "features": true,
+      "scale": false,
+      "log_target": true,
+      "learning_rate": 0.2,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "subsample": 0.8
+    }
+  },
+  {
+    "lab": "lab5",
+    "algorithm": "Gradient Boosting",
+    "task": "classification",
+    "variant": "custom",
+    "ROC-AUC": 0.797962097293746,
+    "F1": 0.7207729468599033,
+    "Accuracy": 0.7316428571428572,
+    "fit_sec": 2.284,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab5",
+    "algorithm": "Gradient Boosting",
+    "task": "regression",
+    "variant": "custom",
+    "MAE": 2943.8121249043434,
+    "RMSE": 5042.541073810019,
+    "R2": 0.9498475787451099,
+    "fit_sec": 4.649,
+    "params": {
+      "clean": false,
+      "features": false,
+      "scale": false,
+      "log_target": false
+    }
+  },
+  {
+    "lab": "lab5",
+    "algorithm": "Gradient Boosting",
+    "task": "classification",
+    "variant": "custom improved",
+    "ROC-AUC": 0.7992002711674355,
+    "F1": 0.72379121691557,
+    "Accuracy": 0.7331428571428571,
+    "fit_sec": 3.647,
+    "params": {
+      "clean": true,
+      "features": false,
+      "scale": false,
+      "log_target": false,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 200,
+      "subsample": 0.8
+    }
+  },
+  {
+    "lab": "lab5",
+    "algorithm": "Gradient Boosting",
+    "task": "regression",
+    "variant": "custom improved",
+    "MAE": 1960.3701005420942,
+    "RMSE": 3753.833368673201,
+    "R2": 0.9722065155803108,
+    "fit_sec": 45.444,
+    "params": {
+      "clean": false,
+      "features": true,
+      "scale": false,
+      "log_target": true,
+      "learning_rate": 0.2,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "subsample": 0.8
+    }
+  }
+]
